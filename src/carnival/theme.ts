@@ -1,17 +1,20 @@
 /**
  * The carnival's colours, fonts and sizes. Games draw with these rather than
  * their own values, so every booth on the midway looks like it belongs.
+ *
+ * The carnival is dressed for Christmas, after the film Jingle All the Way:
+ * pine green, candy-cane red and white, and Christmas-light gold.
  */
 export const theme = {
   colors: {
-    background: '#1b1035',
-    surface: '#2a1a52',
-    text: '#fff8e7',
-    muted: '#b9a9d9',
-    accent: '#ffcc33',
+    background: '#0f2a24',
+    surface: '#1a4036',
+    text: '#fffaf0',
+    muted: '#b8d4cc',
+    accent: '#ffd24a',
     danger: '#ff5a5f',
-    stripeA: '#e63946',
-    stripeB: '#fff8e7',
+    stripeA: '#d62839',
+    stripeB: '#fffaf0',
     water: '#5ec8f2',
     wood: '#8a5a3b',
   },
